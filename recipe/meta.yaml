@@ -17,7 +17,7 @@ build:
 requirements:
   host:
     - setuptools
-    - wheels
+    - wheel
     - python
     - pip
   run:
