@@ -1,13 +1,13 @@
 {% set name = "azure-mgmt-maps" %}
-{% set version = "2.1.0" %}
+{% set version = "2.0.0" %}
 
 package:
   name: {{ name }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/azure-mgmt-maps-{{ version }}.tar.gz
-  sha256: 5d56a697852e5416a76181f18c1d584ff3ef131ce000f6c3e202371db734748d
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.zip
+  sha256: 384e17f76a68b700a4f988478945c3a9721711c0400725afdfcb63cf84e85f0e
 
 build:
   number: 0
@@ -22,10 +22,9 @@ requirements:
     - pip
   run:
     - python
-    - isodate >=0.6.1,<1.0.0
+    - msrest >=0.6.21
     - azure-common >=1.1,<2
-    - azure-mgmt-core >=1.3.2,<2.0.0
-    - typing_extensions >=4.3.0  # [py<38]
+    - azure-mgmt-core>=1.2.0,<2.0.0
 
 test:
   imports:
